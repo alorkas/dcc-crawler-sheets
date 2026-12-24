@@ -32,7 +32,7 @@ export function createApp({
   backupKeep = 14,
 }) {
   const app = express();
-  app.set('trust proxy', true);
+  app.set('trust proxy', 1);
   // the app never sends compressed request bodies: refusing them keeps untrusted gzip/Brotli data away from the
   // decompressors (Node's October 2026 Brotli advisory)
   app.use(express.json({ limit: '6mb', inflate: false }));
