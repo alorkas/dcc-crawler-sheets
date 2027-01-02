@@ -21,7 +21,7 @@
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
-    "@fontsource/bebas-neue": "^5.3.1",
+    "@fontsource/bebas-neue": "^6.0.0",
     "@fontsource/inter": "^5.3.2",
     "@fontsource/oswald": "^5.3.1",
     "@types/react": "^19.3.4",
